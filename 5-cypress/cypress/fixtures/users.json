@@ -1,0 +1,6 @@
+{
+  "_note": "Public demo accounts, printed on the Swag Labs login page.",
+  "password": "secret_sauce",
+  "standard": "standard_user",
+  "lockedOut": "locked_out_user"
+}
